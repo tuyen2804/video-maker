@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:name="Group-3-Copy-2"
+        android:translateX="3"
+        android:translateY="3">
+        <path
+            android:name="Rectangle-5"
+            android:fillColor="#515151"
+            android:pathData="M3.95632019 1.86338283 L15.728638 0.181623148 C16.3376128 0.0946267454 16.9018089 0.517773857 16.9888053 1.12674867 C16.996259 1.17892466 17 1.23156389 17 1.28426959 L17 4.03397072 C17 4.58827417 16.5924122 5.05822682 16.0436798 5.13661717 L4.27136203 6.81837685 C3.66238722 6.90537325 3.09819107 6.48222614 3.01119467 5.87325133 C3.00374096 5.82107534 3 5.76843611 3 5.71573041 L3 2.96602928 C3 2.41172583 3.40758777 1.94177318 3.95632019 1.86338283 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+        <path
+            android:name="Rectangle"
+            android:fillColor="#515151"
+            android:pathData="M 3,3 L 6,3 L 6,15 L 3,15 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+        <path
+            android:name="Rectangle-Copy"
+            android:fillColor="#515151"
+            android:pathData="M 14,3 L 17,3 L 17,14 L 14,14 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+        <path
+            android:name="Oval"
+            android:fillColor="#515151"
+            android:pathData="M 3.09,11.83 C 4.8,11.83 6.18,13.21 6.18,14.91 C 6.18,16.62 4.8,18 3.09,18 C 1.38,18 0,16.62 0,14.91 C 0,13.21 1.38,11.83 3.09,11.83 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+        <path
+            android:name="Oval-Copy"
+            android:fillColor="#515151"
+            android:pathData="M 13.91,10.29 C 15.62,10.29 17,11.67 17,13.37 C 17,15.08 15.62,16.46 13.91,16.46 C 12.2,16.46 10.82,15.08 10.82,13.37 C 10.82,11.67 12.2,10.29 13.91,10.29 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

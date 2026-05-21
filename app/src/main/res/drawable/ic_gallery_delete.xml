@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="23dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="23">
+    <group android:name="photo／video-pick">
+        <path
+            android:name="Oval-2-Copy"
+            android:fillColor="#ffffff"
+            android:pathData="M 1,11.25 a 11.25,11.25 0 0 1 22.5,0 a 11.25,11.25 0 0 1 -22.5,0 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+        <path
+            android:name="Combined-Shape"
+            android:fillColor="#3b3b3b"
+            android:pathData="M 12.43,10.02 L 16.46,6 L 17.87,7.41 L 13.85,11.43 L 17.87,15.46 L 16.46,16.87 L 12.43,12.85 L 8.41,16.87 L 7,15.46 L 11.02,11.43 L 7,7.41 L 8.41,6 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+    </group>
+</vector>

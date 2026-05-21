@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="15dp"
+    android:width="15dp"
+    android:viewportWidth="15"
+    android:viewportHeight="15">
+    <group android:name="Group-22">
+        <path
+            android:name="Rectangle-3-Copy"
+            android:fillColor="#fe5722"
+            android:pathData="M 11,0 Q 15,0 15,4 L 15,11 Q 15,15 11,15 L 4,15 Q 0,15 0,11 L 0,4 Q 0,0 4,0 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+        <path
+            android:name="Rectangle-5-Copy-3"
+            android:fillColor="#ffffff"
+            android:pathData="M 6.5,2.5 L 8.5,2.5 L 8,10 L 7,10 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+        <path
+            android:name="Oval-9-Copy"
+            android:fillColor="#ffffff"
+            android:pathData="M 6.5,12 a 1,1 0 0 1 2,0 a 1,1 0 0 1 -2,0 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

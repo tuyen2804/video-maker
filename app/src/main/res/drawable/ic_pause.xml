@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="48dp"
+    android:width="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <group android:name="new">
+        <group
+            android:name="Group-11-Copy"
+            android:translateX="28"
+            android:translateY="18"/>
+        <group
+            android:name="Group-21"
+            android:translateX="18"
+            android:translateY="17">
+            <path
+                android:name="Line-3"
+                android:fillColor="#595959"
+                android:pathData="M0,-1.75 L0,15.7569431 L4,15.7569431 L4,-1.75z"
+                android:fillType="nonZero"/>
+            <path
+                android:name="Line-3-Copy"
+                android:fillColor="#595959"
+                android:pathData="M9,-1.75 L9,15.7569431 L13,15.7569431 L13,-1.75z"
+                android:fillType="nonZero"/>
+        </group>
+    </group>
+</vector>

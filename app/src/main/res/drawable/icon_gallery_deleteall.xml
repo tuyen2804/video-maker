@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:name="icon_delete-4"
+        android:translateX="5"
+        android:translateY="2.5">
+        <path
+            android:name="Rectangle-208"
+            android:fillColor="#ffffff"
+            android:pathData="M1 4.5 L1 16.4941413 C1 17.6019465 1.90195036 18.5 3.0085302 18.5 L10.9914698 18.5 C12.1007504 18.5 13 17.6029399 13 16.4941413 L13 4.5 L1 4.5 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+        <path
+            android:name="Rectangle-209"
+            android:fillColor="#ffffff"
+            android:pathData="M 0,1.5 L 14,1.5 L 14,3.5 L 0,3.5 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+        <path
+            android:name="Rectangle-210"
+            android:fillColor="#ffffff"
+            android:pathData="M4.49100518 0.5 C4.21983051 0.5 4 0.731933594 4 1 L4 1.5 L10 1.5 L10 1 C10 0.723857625 9.77211952 0.5 9.50899482 0.5 L4.49100518 0.5 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

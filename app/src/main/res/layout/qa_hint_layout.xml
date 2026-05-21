@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="end|bottom"
+    android:layout_gravity="end"
+    android:orientation="vertical"
+    android:id="@+id/qa_clip_hint"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="40dp"
+    android:layout_centerHorizontal="true"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:id="@+id/hint_arrow_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/bg_pointer_pop"
+        android:rotation="180"
+        android:layout_marginEnd="76dp"/>
+    <TextView
+        android:textSize="14sp"
+        android:textColor="@color/new_hint_text_color"
+        android:gravity="end"
+        android:id="@+id/hint_text"
+        android:background="@drawable/new_hint_bg_with_corner"
+        android:padding="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="260dp"
+        android:minHeight="43dp"
+        android:text="@string/qa_new_hint"
+        android:fontFamily="sans-serif-medium"
+        android:textAlignment="gravity"
+        android:layout_marginEnd="10dp"/>
+</LinearLayout>

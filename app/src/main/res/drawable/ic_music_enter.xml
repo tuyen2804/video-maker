@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:name="Group-3-Copy-2"
+        android:translateX="3"
+        android:translateY="3">
+        <path
+            android:name="Oval-2"
+            android:fillColor="#525252"
+            android:pathData="M8.825 16 C12.5943434 16 15.65 12.8659932 15.65 9 C15.65 5.13400675 12.5943434 2 8.825 2 C5.05565658 2 2 5.13400675 2 9 C2 12.8659932 5.05565658 16 8.825 16 Z M8.825 18 C3.93959586 18 0 13.9593889 0 9 C0 4.04061113 3.93959586 0 8.825 0 C13.7104041 0 17.65 4.04061113 17.65 9 C17.65 13.9593889 13.7104041 18 8.825 18 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+        <path
+            android:name="Line"
+            android:fillColor="#525252"
+            android:pathData="M 1,10 L 1,8 L 16,8 L 16,10 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+        <path
+            android:name="Line"
+            android:fillColor="#525252"
+            android:pathData="M 8,2 L 10,2 L 10,16 L 8,16 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+        <path
+            android:name="Oval-3"
+            android:fillColor="#525252"
+            android:pathData="M8.85416667 15.8205128 C10.0026042 15.8205128 11.9166667 12.6489683 11.9166667 9.17948718 C11.9166667 5.71000606 10.0026042 2.53846154 8.85416667 2.53846154 C7.70572917 2.53846154 5.79166667 5.71000606 5.79166667 9.17948718 C5.79166667 12.6489683 7.70572917 15.8205128 8.85416667 15.8205128 Z M8.85416667 17.8205128 C6.07963867 17.8205128 3.79166667 13.3091888 3.79166667 9.17948718 C3.79166667 5.04978554 6.07963867 0.538461538 8.85416667 0.538461538 C11.6286947 0.538461538 13.9166667 5.04978554 13.9166667 9.17948718 C13.9166667 13.3091888 11.6286947 17.8205128 8.85416667 17.8205128 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+    </group>
+</vector>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group android:name="photo／video-pick">
+        <path
+            android:name="Line-2-Copy-3"
+            android:fillColor="#ffffff"
+            android:pathData="M 11,8 L 13,8 L 13,14 L 11,14 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+        <path
+            android:name="Line-2-Copy-2"
+            android:fillColor="#ffffff"
+            android:pathData="M 17,12 L 17,14 L 11,14 L 11,12 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+        <path
+            android:name="Oval-5-Copy"
+            android:fillColor="#ffffff"
+            android:pathData="M12.5 22.5 C6.70101013 22.5 2 17.7989899 2 12 C2 6.20101013 6.70101013 1.5 12.5 1.5 C18.2989899 1.5 23 6.20101013 23 12 C23 17.7989899 18.2989899 22.5 12.5 22.5 Z M12.5 20.5 C17.1944204 20.5 21 16.6944204 21 12 C21 7.30557963 17.1944204 3.5 12.5 3.5 C7.80557963 3.5 4 7.30557963 4 12 C4 16.6944204 7.80557963 20.5 12.5 20.5 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+    </group>
+</vector>

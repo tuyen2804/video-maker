@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group android:name="主界面">
+        <group
+            android:name="Group-25"
+            android:translateX="5"
+            android:translateY="5">
+            <path
+                android:name="Combined-Shape"
+                android:fillColor="#0c000000"
+                android:pathData="M2.67857143 4.9 C3.76419343 4.9 4.65714286 3.9665702 4.65714286 2.8 C4.65714286 1.6334298 3.76419343 0.7 2.67857143 0.7 C1.59294942 0.7 0.7 1.6334298 0.7 2.8 C0.7 3.9665702 1.59294942 4.9 2.67857143 4.9 Z M2.67857143 13.3 C3.76419343 13.3 4.65714286 12.3665702 4.65714286 11.2 C4.65714286 10.0334298 3.76419343 9.1 2.67857143 9.1 C1.59294942 9.1 0.7 10.0334298 0.7 11.2 C0.7 12.3665702 1.59294942 13.3 2.67857143 13.3 Z"
+                android:strokeColor="#ffffff"
+                android:strokeWidth="1.4"/>
+            <path
+                android:name="Combined-Shape"
+                android:fillColor="#ffffff"
+                android:pathData="M7.24137931 8.5 L5.17241379 10.5 L3.62068966 9 L5.68965517 7 L3.10344828 4.5 L4.65517241 3 L15 13 L11.8965517 13 L7.24137931 8.5 Z M6.20689655 6 L6.20689655 7 L7.24137931 7 L7.24137931 6 L6.20689655 6 Z M8.27586207 4.5 L11.8965517 1 L15 1 L9.82758621 6 L8.27586207 4.5 Z"/>
+        </group>
+        <path
+            android:name="Oval"
+            android:fillColor="#0c000000"
+            android:pathData="M 0,12 a 12,12 0 0 1 24,0 a 12,12 0 0 1 -24,0 z"
+            android:strokeColor="#00ffffff"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

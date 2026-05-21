@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="36dp"
+    android:width="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <group android:name="Page-1">
+        <group
+            android:name="Group-9"
+            android:translateX="13"
+            android:translateY="12">
+            <group android:name="Group-17-Copy">
+                <group android:name="Group-4">
+                    <path
+                        android:name="Triangle-5"
+                        android:fillColor="#ff000000"
+                        android:pathData="M2.58481532 11.128411 C1.43340361 11.8859187 0.5 11.3907084 0.5 10.0004813 L0.5 2.49951873 C0.5 1.11907265 1.42819714 0.610656012 2.58481532 1.37158902 L7.91518468 4.87841098 C9.06659639 5.63591868 9.07180286 6.86065601 7.91518468 7.62158902 L2.58481532 11.128411 Z"/>
+                    <path
+                        android:name="Rectangle-1228"
+                        android:fillColor="#ff000000"
+                        android:pathData="M 0,0 L 2,0 L 2,13 L 0,13 z"/>
+                </group>
+            </group>
+        </group>
+        <path
+            android:name="Oval"
+            android:fillColor="#454545"
+            android:pathData="M 4,18 a 14,14 0 0 1 28,0 a 14,14 0 0 1 -28,0 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

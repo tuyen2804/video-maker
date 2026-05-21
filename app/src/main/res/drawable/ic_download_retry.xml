@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:name="Group-13"
+        android:translateX="1"
+        android:translateY="0">
+        <path
+            android:name="Oval-4"
+            android:fillColor="#ffffff"
+            android:pathData="M4.77489582 16.1578517 L6.49050087 15.1298929 C7.56992205 16.9313857 9.47738679 18.0485003 11.5706754 18.0485003 C14.8571679 18.0485003 17.5308315 15.3126585 17.5308315 11.9264801 C17.5308315 8.5403018 14.8571679 5.80446 11.5706754 5.80446 C9.04211606 5.80446 6.80993696 7.43814204 5.96303488 9.84663035 L4.07628039 9.18318669 C5.20073597 5.98536941 8.18061838 3.80446 11.5706754 3.80446 C15.972159 3.80446 19.5308315 7.44589227 19.5308315 11.9264801 C19.5308315 16.407068 15.972159 20.0485003 11.5706754 20.0485003 C8.76328883 20.0485003 6.21018171 18.5532626 4.77489582 16.1578517 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+        <path
+            android:name="Rectangle-3"
+            android:fillColor="#ffffff"
+            android:pathData="M 9,10.19 L 4.73,16.16 L 1,10.19 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

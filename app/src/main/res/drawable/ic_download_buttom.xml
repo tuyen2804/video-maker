@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:name="Group-13-Copy"
+        android:translateX="7"
+        android:translateY="6">
+        <group
+            android:name="Group-12-Copy-4"
+            android:translateX="1"
+            android:translateY="0">
+            <group android:name="Group-11">
+                <path
+                    android:name="Combined-Shape"
+                    android:fillColor="#ff000000"
+                    android:pathData="M5.0303193 8.10701579 C4.87505133 8.45793992 4.52381225 8.70279326 4.11538462 8.70279326 C3.76775108 8.70279326 3.46154824 8.52540734 3.28235259 8.25621201 C3.15233237 8.22453819 3.02658452 8.16609659 2.91334999 8.07977577 L0.624517617 6.33495544 C0.185300524 6.00013192 0.100672813 5.37264802 0.435496334 4.93343093 C0.770319855 4.49421383 1.39780375 4.40958612 1.83702084 4.74440964 L3.11538462 5.71893059 L3.11538462 1.12610229 C3.11538462 0.573817543 3.56309987 0.126102293 4.11538462 0.126102293 C4.66766937 0.126102293 5.11538462 0.573817543 5.11538462 1.12610229 L5.11538462 5.52863355 L6.14411922 4.74440964 C6.58333632 4.40958612 7.21082021 4.49421383 7.54564374 4.93343093 C7.88046726 5.37264802 7.79583955 6.00013192 7.35662245 6.33495544 L5.06779008 8.07977577 C5.05544499 8.08918666 5.04295117 8.09826619 5.0303193 8.10701579 Z"/>
+            </group>
+        </group>
+        <path
+            android:name="Line-3"
+            android:fillColor="#ffffff"
+            android:pathData="M1 12 C0.471279211 12 0 11.5522847 0 11 C0 10.4477153 0.471279211 10 1 10 L9 10 C9.52872079 10 10 10.4477153 10 11 C10 11.5522847 9.52872079 12 9 12 L1 12 Z"
+            android:fillType="nonZero"/>
+    </group>
+</vector>

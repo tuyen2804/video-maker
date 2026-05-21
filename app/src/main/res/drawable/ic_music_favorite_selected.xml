@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group android:name="music">
+        <path
+            android:name="Combined-Shape-Copy-21"
+            android:fillColor="@color/app_main_color"
+            android:pathData="M3 9.5 C3 6.46243388 5.46243388 4 8.5 4 C10.0397697 4 11.474311 4.63752402 12.5 5.72481066 C13.525689 4.63752402 14.9602303 4 16.5 4 C19.5375661 4 22 6.46243388 22 9.5 C22 10.3473867 21.807623 11.1665678 21.4466784 11.9070161 L20.7977317 12.9324256 C20.6038731 13.1748673 20.3898427 13.4006357 20.1882977 13.5778896 L13.9857634 20.1209232 C12.9705568 21.1918614 11.2794022 21.2370407 10.208464 20.2218341 C10.1245419 20.1422793 10.0458728 20.0573603 9.97295304 19.9676128 L4.69404931 13.4704941 C3.61965144 12.4404522 3 11.0191218 3 9.5 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+    </group>
+</vector>

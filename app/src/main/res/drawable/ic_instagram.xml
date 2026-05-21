@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group android:name="music">
+        <path
+            android:name="Oval-Copy-3"
+            android:fillColor="#525252"
+            android:pathData="M12 16 C9.790861 16 8 14.209139 8 12 C8 9.790861 9.790861 8 12 8 C14.209139 8 16 9.790861 16 12 C16 14.209139 14.209139 16 12 16 Z M12 14 C13.1045695 14 14 13.1045695 14 12 C14 10.8954305 13.1045695 10 12 10 C10.8954305 10 10 10.8954305 10 12 C10 13.1045695 10.8954305 14 12 14 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+        <path
+            android:name="Oval-4-Copy-5"
+            android:fillColor="#525252"
+            android:pathData="M 15,8 a 1,1 0 0 1 2,0 a 1,1 0 0 1 -2,0 z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+        <path
+            android:name="Rectangle-14-Copy-3"
+            android:fillColor="#525252"
+            android:pathData="M8.4 6 C7.0745166 6 6 7.0745166 6 8.4 L6 15.6 C6 16.9254834 7.0745166 18 8.4 18 L15.6 18 C16.9254834 18 18 16.9254834 18 15.6 L18 8.4 C18 7.0745166 16.9254834 6 15.6 6 L8.4 6 Z M8.4 4 L15.6 4 C18.0300529 4 20 5.9699471 20 8.4 L20 15.6 C20 18.0300529 18.0300529 20 15.6 20 L8.4 20 C5.9699471 20 4 18.0300529 4 15.6 L4 8.4 C4 5.9699471 5.9699471 4 8.4 4 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+    </group>
+</vector>

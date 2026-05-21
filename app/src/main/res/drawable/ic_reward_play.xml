@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="11dp"
+    android:width="11dp"
+    android:viewportWidth="11"
+    android:viewportHeight="11">
+    <group android:name="文-字">
+        <path
+            android:name="Combined-Shape-Copy-2"
+            android:fillColor="#ffffff"
+            android:pathData="M5.5 11 C2.46243388 11 0 8.53756612 0 5.5 C0 2.46243388 2.46243388 0 5.5 0 C8.53756612 0 11 2.46243388 11 5.5 C11 8.53756612 8.53756612 11 5.5 11 Z M3.66666667 7.39632289 C3.66666667 7.59368547 3.72542017 7.78649254 3.83530333 7.94972552 C4.13803623 8.39943947 4.74455226 8.51623785 5.18999481 8.21060202 L7.95382133 6.31423082 C8.05546723 6.24448753 8.14313914 6.15597492 8.21222001 6.05335432 C8.51495291 5.60364037 8.39926388 4.99130839 7.95382133 4.68567256 L5.18999481 2.78930136 C5.02831223 2.67836451 4.83733644 2.61904762 4.64184842 2.61904762 C4.10327041 2.61904762 3.66666667 3.059838 3.66666667 3.60358049 L3.66666667 7.39632289 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

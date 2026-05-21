@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="15dp"
+    android:width="23dp"
+    android:viewportWidth="23"
+    android:viewportHeight="15">
+    <group
+        android:name="video"
+        android:translateX="0"
+        android:translateY="0">
+        <path
+            android:name="Shape"
+            android:fillColor="#ffffff"
+            android:pathData="M17.8888889,5.625 L17.8888889,1.25 C17.8888889,0.559644063 17.3168083,0 16.6111111,0 L1.27777778,0 C0.572080597,0 0,0.559644063 0,1.25 L0,13.75 C0,14.4403559 0.572080597,15 1.27777778,15 L16.6111111,15 C17.3168083,15 17.8888889,14.4403559 17.8888889,13.75 L17.8888889,9.375 L23,14.375 L23,0.625 L17.8888889,5.625 Z"
+            android:strokeColor="#00000000"
+            android:strokeWidth="1"
+            android:fillType="nonZero"/>
+    </group>
+</vector>
